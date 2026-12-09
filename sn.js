@@ -1,14 +1,14 @@
 const messages = [
     "¿segura?",
     "¿de verdad?",
-    "¿de vdd de vdd de vdd segura?",
-    "amor...",
+    "¿de vdd, de vdd, de vdd segura?",
+    ".....",
     "Si dices que no, m voy a poner triste..",
     "estaré triste...",
     "muy triste...",
     "muy, muy, muy, muy, muy, muy triste...",
     "ya no t voy a preguntar nada...",
-    "MENTIRA, dime q sí"
+    "MENTIRA, ya dime q sí"
 ];
 
 let messageIndex = 0;
